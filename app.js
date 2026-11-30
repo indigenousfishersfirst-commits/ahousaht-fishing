@@ -1,6 +1,6 @@
 (function () {
   var c = window.CFE, t = function (s) { return Date.parse(s); };
-  var q = /pplx\.app$/.test(location.hostname) ? null : new URLSearchParams(location.search).get('preview');
+  var q = /(pplx\.app|iff\.fish)$/.test(location.hostname) ? null : new URLSearchParams(location.search).get('preview');
   var now = q ? Date.parse(q + 'T12:00:00-07:00') : Date.now();
   if (isNaN(now)) now = Date.now();
   var open = t(c.open), close = t(c.close), vOpen = t(c.voteOpen), vClose = t(c.voteClose);
